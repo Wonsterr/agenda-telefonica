@@ -147,7 +147,7 @@ namespace Contatos.UI
             return new Contato
             {
                 Id = _idSelecionado ?? 0,
-                Nome = txtNome.Text.Trim(),
+                Nome = txtName.Text.Trim(),
                 Telefone = txtTelefone.Text.Trim(),
                 Email = string.IsNullOrWhiteSpace(txtEmail.Text)
             ? null
@@ -174,11 +174,6 @@ namespace Contatos.UI
 
 
         private void txtEmail_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnCadastrar_Click_1(object sender, EventArgs e)
         {
 
         }

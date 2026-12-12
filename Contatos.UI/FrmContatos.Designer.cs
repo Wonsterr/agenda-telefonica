@@ -116,6 +116,7 @@
             btnNovo.TabIndex = 7;
             btnNovo.Text = "Novo / Limpar";
             btnNovo.UseVisualStyleBackColor = false;
+            btnNovo.Click += btnNovo_Click;
             // 
             // btnCadastrar
             // 
@@ -127,7 +128,7 @@
             btnCadastrar.TabIndex = 8;
             btnCadastrar.Text = "Cadastrar";
             btnCadastrar.UseVisualStyleBackColor = false;
-            btnCadastrar.Click += btnCadastrar_Click_1;
+            btnCadastrar.Click += btnCadastrar_Click;
             // 
             // btnAtualizar
             // 
@@ -139,6 +140,7 @@
             btnAtualizar.TabIndex = 9;
             btnAtualizar.Text = "Atualizar";
             btnAtualizar.UseVisualStyleBackColor = false;
+            btnAtualizar.Click += btnAtualizar_Click;
             // 
             // btnExcluir
             // 
@@ -150,6 +152,7 @@
             btnExcluir.TabIndex = 10;
             btnExcluir.Text = "Excluir";
             btnExcluir.UseVisualStyleBackColor = false;
+            btnExcluir.Click += btnExcluir_Click;
             // 
             // btnRecarregar
             // 
@@ -160,6 +163,7 @@
             btnRecarregar.TabIndex = 11;
             btnRecarregar.Text = "Recarregar";
             btnRecarregar.UseVisualStyleBackColor = false;
+            btnRecarregar.Click += btnRecarregar_Click;
             // 
             // dgvContatos
             // 
